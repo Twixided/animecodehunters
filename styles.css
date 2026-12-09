@@ -1,0 +1,59 @@
+
+:root{--bg:#F3F5FB;--card:#FFFFFF;--ink:#1A1E3C;--mute:#5E6485;--line:#DADEEE;--acc:#3350F0;--accink:#FFFFFF;--ok:#12805C;--okbg:#DDF3EA;--dead:#8A8FA8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1226;--card:#171B38;--ink:#EBEDFA;--mute:#A1A7CC;--line:#2A2F57;--acc:#8EA0FF;--accink:#0F1226;--ok:#6FE0B4;--okbg:#17382F;--dead:#7C82A8}}
+:root[data-theme="dark"]{--bg:#0F1226;--card:#171B38;--ink:#EBEDFA;--mute:#A1A7CC;--line:#2A2F57;--acc:#8EA0FF;--accink:#0F1226;--ok:#6FE0B4;--okbg:#17382F;--dead:#7C82A8}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "DM Sans",system-ui,sans-serif}
+main{max-width:560px;margin:0 auto;padding:18px 16px 48px}
+.note{background:var(--okbg);color:var(--ok);border-radius:10px;padding:8px 12px;font-size:13px;font-weight:500;margin-bottom:16px}
+h1{font:800 34px/1.05 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+.lede{color:var(--mute);margin:0 0 20px;max-width:46ch}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:14px}
+.tabs button{flex:0 0 auto;padding:10px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;font:inherit;font-weight:500;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.meta{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--mute);margin:0 0 10px}
+.code{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 12px 12px 14px;margin-bottom:8px}
+.code b{font:500 17px "DM Mono",ui-monospace,monospace;word-break:break-all}
+.code span{display:block;font-size:14px;color:var(--mute)}
+.code small{display:block;font-size:12px;color:var(--ok);margin-top:2px}
+.copy{flex:0 0 auto;padding:9px 14px;border:0;border-radius:9px;background:var(--acc);color:var(--accink);font:inherit;font-weight:700;cursor:pointer;min-width:72px}
+.copy.done{background:var(--ok);color:var(--accink)}
+details{margin-top:16px}
+summary{cursor:pointer;font-weight:700;padding:8px 0}
+.dead{opacity:.75}
+.dead b{text-decoration:line-through;color:var(--dead)}
+.dead small{color:var(--dead)}
+.how{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:18px;font-size:14px;color:var(--mute)}
+.how b{color:var(--ink)}
+.how ol{margin:8px 0 6px;padding-left:20px;color:var(--ink)}
+.how li{margin-bottom:4px}
+.how p{margin:8px 0 0}
+.shotbox{margin-top:12px}
+.shot{display:block;width:100%;border-radius:10px;border:1px solid var(--line);margin:6px 0 2px;background:#0b1020}
+.shotbox.narrow .shot{max-width:112px}
+.cap{font-size:12px;color:var(--mute)}
+.lvl{font-style:normal;margin-left:6px;padding:1px 8px;border:1px solid var(--line);border-radius:999px;font-size:12px;font-weight:700;color:var(--ink)}
+footer{margin-top:28px;font-size:12px;color:var(--mute)}
+button:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:no-preference){.copy{transition:background .15s}}
+
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:18px}
+.brand{font:800 20px/1 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+nav.games{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
+nav.games a,footer a,.how a,.intro a{color:var(--acc)}
+nav.games a[aria-current="page"]{color:var(--ink);font-weight:700;text-decoration:none}
+h1{font-size:30px}
+h2{font:800 20px/1.2 "Bricolage Grotesque",system-ui,sans-serif;margin:26px 0 8px}
+.intro{color:var(--mute);margin:0 0 18px}
+.cards{display:grid;gap:10px;margin:0 0 8px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink);text-decoration:none}
+.card b{display:block;font-size:17px}
+.card span{display:block;font-size:14px;color:var(--mute);margin-top:2px}
+.card:hover{border-color:var(--acc)}
+.prose p,.prose li{color:var(--ink)}
+.prose p{margin:0 0 12px}
+.prose ul{padding-left:20px;margin:0 0 12px}
+.other{margin-top:22px;font-size:14px;color:var(--mute)}
+footer{line-height:1.7}
